@@ -1,0 +1,12 @@
+[package]
+name = "auvis-pro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = { version = "0.2.1" }
+anyhow = "1.0"
+cpal = "0.15"
+rustfft = "6.1"
+mlua = {version = "0.10", features = ["lua54", "vendored"]}
+serde = "1.0.228"
